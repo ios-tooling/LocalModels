@@ -1,0 +1,77 @@
+{
+  "originHash" : "3e43beee38e19852d3308a380bf90e427d0e11c6f2e1d9235dab5aabc03557c8",
+  "pins" : [
+    {
+      "identity" : "brainpower",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bengottlieb/Brainpower.git",
+      "state" : {
+        "revision" : "a2874b02e12945ceda5995a047a15f0ae80cdac4"
+      }
+    },
+    {
+      "identity" : "chronicle",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ios-tooling/Chronicle/",
+      "state" : {
+        "revision" : "c3889670ec09f0b1d07da0402b41ba5c13f053ca",
+        "version" : "0.0.30"
+      }
+    },
+    {
+      "identity" : "cloudseeding",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ios-tooling/cloudseeding",
+      "state" : {
+        "revision" : "d25fa5226c974678bd3823c14aeaf6db28827225",
+        "version" : "0.2.1"
+      }
+    },
+    {
+      "identity" : "convey",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ios-tooling/Convey/",
+      "state" : {
+        "branch" : "sse-and-header-redaction",
+        "revision" : "b9cc3334c66de6d9a08cf345917a39d95222874d"
+      }
+    },
+    {
+      "identity" : "johnnycache",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ios-tooling/JohnnyCache.git",
+      "state" : {
+        "revision" : "4988a3219f36b8e97b82e8f8c52e12a8db2b2301",
+        "version" : "1.1.0"
+      }
+    },
+    {
+      "identity" : "suite",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ios-tooling/Suite",
+      "state" : {
+        "revision" : "1fb22466968268ba35e5cdcdbf6791dd6e644452",
+        "version" : "1.4.15"
+      }
+    },
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-syntax",
+      "state" : {
+        "revision" : "79e4b74a295b6eb74a8b585e3a39d29e70c1dbd1",
+        "version" : "603.0.2"
+      }
+    },
+    {
+      "identity" : "tagalong",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ios-tooling/TagAlong/",
+      "state" : {
+        "revision" : "9f8a8e8be5f583d53afb337e5c13f35516279df4",
+        "version" : "0.0.7"
+      }
+    }
+  ],
+  "version" : 3
+}
